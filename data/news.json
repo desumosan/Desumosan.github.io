@@ -1,26 +1,10 @@
 {
-  "updated_at": "2026-11-28T03:38:44.405801+00:00",
+  "updated_at": "2026-11-29T02:44:43.147012+00:00",
   "articles": [
-    {
-      "title": "日銀は3月に「利上げ終了」か、27年の日本経済は景気回復基調もAI・半導体投資と消費低迷の“綱引き”続く - ダイヤモンド・オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZWTNwR2xxV2VlenNrUk5HR2FPRVh0QlNlRjJPYjFhZzY1QWpBV0lQbHpCWE5JTVZSX3FmSUp2Q1RSd3NHSzI1YVRicjQ?oc=5",
-      "published": "Tue, 24 Nov 2026 19:20:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 35,
-      "category": "金融政策"
-    },
-    {
-      "title": "日経平均反発 AI関連株に買い先行、一時1200円高も上げ幅縮小 - 日経CNBC online",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XZ3M1Y2ZzY2M0aUNrV1RJT3FSRlBqWTZpbjFkNHcySi00QV9WTmRWbF9uY1lBc0FBaF9ZVnMyU2kxYzFDaTVXcVFybnlySnc4bzZDQg?oc=5",
-      "published": "Thu, 26 Nov 2026 07:07:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 18,
-      "category": "為替・金利"
-    },
     {
       "title": "日本経済にとって円安と円高のどちらが良いか 「二匹目のどじょう」ならぬ「抹茶の二番煎じ」から考える 野村證券・岡崎康平 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ - 野村證券",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jdUpKY2tHOVlvaVpqbk9UY0gzQ1U1NGdNQ2dnTXpWQTZ2SktTS1JxcFZkVHdkemJEMXRXamx6dENCZS10cjZHaDZnMlEzOHVMaE5pOTNEcjN1UFhiVXNv?oc=5",
-      "published": "Fri, 27 Nov 2026 08:00:11 GMT",
+      "published": "Sat, 28 Nov 2026 08:45:51 GMT",
       "source": "Google News 日本経済",
       "score": 16,
       "category": "為替・金利"
@@ -32,14 +16,6 @@
       "source": "NHK 経済",
       "score": 13,
       "category": "物価・家計"
-    },
-    {
-      "title": "「12月利上げ」後の日本経済展望【マーケットビュー】 - テレ東BIZ",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5eVMtN2p5dmxyQzU3Z2pNdmR0dUZjdWIyTTdvMmx4U0tIenNtdFZjdndoeVdtMUlxbmN6YlFMYTluSGk2VXljbVRXQnI0UUtyZ1puRXQxR0l0LU05VVdBRlJTbWY?oc=5",
-      "published": "Thu, 26 Nov 2026 22:05:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 9,
-      "category": "金融政策"
     },
     {
       "title": "データセンター整備めぐり 政府が関係者向け指針策定へ",
@@ -58,20 +34,28 @@
       "category": "企業・産業"
     },
     {
-      "title": "Sakana AI 防衛分野特化の新会社設立",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261127de82640",
-      "published": "Fri, 27 Nov 2026 18:26:35 +0900",
-      "source": "NHK 経済",
-      "score": 6,
-      "category": "企業・産業"
-    },
-    {
       "title": "｢もう管理職はいらない｣ 震源はシリコンバレー、AIで消える肩書と階層 - 日本経済新聞",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvcEZSNElnNm9vNS1MUERGbmVjdVk5ZWtMbHpsR1BFRkxUUllqdkYwRlZ6TUU0Z29uLU8wUkhHM0t4ZVFIdWI4ZXVlTXpXOHZXTWtieFo4UGxXdkwzQUllaGI2X05OS25VRFRUMw?oc=5",
       "published": "Fri, 27 Nov 2026 19:00:00 GMT",
       "source": "Google News 日本経済",
       "score": 4,
       "category": "企業・産業"
+    },
+    {
+      "title": "中国の長時間労働、若者に不満のマグマ バズる「双休」「007」 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xZlloZUthaEtQV0dyUTYtMUF3MFZJbWZxV3JtTWlYR2t3dFVUNUo2ZV9jQjdOSzMtaE5lWjQtbWFZZWtIZDNjdlJNREt3LWV0MFl1YjFDbnIzVlo1YWZHQnRGWk5Yd3NXX1d4Qw?oc=5",
+      "published": "Sat, 28 Nov 2026 20:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 3,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "通販「フェリシモ」アドレスなど最大166万件余 漏えいのおそれ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261128de82980",
+      "published": "Sat, 28 Nov 2026 17:18:13 +0900",
+      "source": "NHK 経済",
+      "score": 2,
+      "category": "経済ニュース"
     },
     {
       "title": "三菱造船所じん肺集団訴訟 第3陣 賠償命令が確定 最高裁",
@@ -160,32 +144,48 @@
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
+    },
+    {
+      "title": "米ブラックフライデー、高額消費に変調の兆し ｢高級ブランドやめる｣ - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zQ0FSdk5BUVFORmJKOUZFMHRyVVNpQnhPS2FmdGN0TVkzSWwzYUtWSkVNVnhKRFkyX2NFYWR0Q0lBbG5xdnFBRE9KYnBsZWppdVFYTkJranFubk9QSUljaE9JWW81STZjWXdKeQ?oc=5",
+      "published": "Fri, 27 Nov 2026 21:20:57 GMT",
+      "source": "Google News 日本経済",
+      "score": -5,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "日韓「経済共同体」へ商工会が初提言、観光・決済・人材で連携 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kTk9ob2pmREFzWHZyMlRud01zZXpXN21vRmtfdkJwNTd2VnZ0TG1tUWFSb0tPcVlYRzlUOW5FcDdsNVdDYUNucndmQVotOHhtVlkzQ1J3cXBOOEpLVXVTV2Z2ckhnRmQ0ZVhFdw?oc=5",
+      "published": "Sun, 29 Nov 2026 00:11:06 GMT",
+      "source": "Google News 日本経済",
+      "score": -5,
+      "category": "経済ニュース"
     }
   ],
   "top_articles": [
     {
-      "title": "日銀は3月に「利上げ終了」か、27年の日本経済は景気回復基調もAI・半導体投資と消費低迷の“綱引き”続く - ダイヤモンド・オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZWTNwR2xxV2VlenNrUk5HR2FPRVh0QlNlRjJPYjFhZzY1QWpBV0lQbHpCWE5JTVZSX3FmSUp2Q1RSd3NHSzI1YVRicjQ?oc=5",
-      "published": "Tue, 24 Nov 2026 19:20:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 35,
-      "category": "金融政策"
-    },
-    {
-      "title": "日経平均反発 AI関連株に買い先行、一時1200円高も上げ幅縮小 - 日経CNBC online",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XZ3M1Y2ZzY2M0aUNrV1RJT3FSRlBqWTZpbjFkNHcySi00QV9WTmRWbF9uY1lBc0FBaF9ZVnMyU2kxYzFDaTVXcVFybnlySnc4bzZDQg?oc=5",
-      "published": "Thu, 26 Nov 2026 07:07:00 GMT",
-      "source": "Google News 日本経済",
-      "score": 18,
-      "category": "為替・金利"
-    },
-    {
       "title": "日本経済にとって円安と円高のどちらが良いか 「二匹目のどじょう」ならぬ「抹茶の二番煎じ」から考える 野村證券・岡崎康平 | NOMURA ウェルスタイル – 野村の投資＆マネーライフ - 野村證券",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jdUpKY2tHOVlvaVpqbk9UY0gzQ1U1NGdNQ2dnTXpWQTZ2SktTS1JxcFZkVHdkemJEMXRXamx6dENCZS10cjZHaDZnMlEzOHVMaE5pOTNEcjN1UFhiVXNv?oc=5",
-      "published": "Fri, 27 Nov 2026 08:00:11 GMT",
+      "published": "Sat, 28 Nov 2026 08:45:51 GMT",
       "source": "Google News 日本経済",
       "score": 16,
       "category": "為替・金利"
+    },
+    {
+      "title": "12月使用分の電気料金 大手10社で値下がり 政府の補助再開で",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261127de82770",
+      "published": "Fri, 27 Nov 2026 20:52:07 +0900",
+      "source": "NHK 経済",
+      "score": 13,
+      "category": "物価・家計"
+    },
+    {
+      "title": "データセンター整備めぐり 政府が関係者向け指針策定へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261128de82863",
+      "published": "Sat, 28 Nov 2026 10:47:00 +0900",
+      "source": "NHK 経済",
+      "score": 7,
+      "category": "政策・財政"
     }
   ]
 }
