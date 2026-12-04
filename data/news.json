@@ -1,122 +1,162 @@
 {
-  "updated_at": "2026-12-03T21:16:00.053374+00:00",
+  "updated_at": "2026-12-04T10:52:04.615275+00:00",
   "articles": [
     {
-      "title": "株価 値上がり AI・半導体銘柄に買い注文",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85535",
-      "published": "Thu, 03 Dec 2026 12:05:00 +0900",
+      "title": "日経平均終値1665円安、6万円割れ 「オープンAI苦戦」で半導体売り - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
+      "published": "Fri, 04 Dec 2026 02:55:47 GMT",
+      "source": "Google News 日本経済",
+      "score": 23,
+      "category": "為替・金利"
+    },
+    {
+      "title": "株価 6万円割れ AI・半導体関連銘柄を中心に売り注文",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86181",
+      "published": "Fri, 04 Dec 2026 16:03:16 +0900",
       "source": "NHK 経済",
       "score": 16,
       "category": "企業・産業"
     },
     {
-      "title": "片山財務相がベッセント長官と会談 為替など高い警戒感で一致",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85995",
-      "published": "Fri, 04 Dec 2026 04:04:00 +0900",
+      "title": "日経平均5日続伸、一時1400円高も失速 「投資の神様」バフェット氏死去 - 日経CNBC online",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TYVhMcDUxS3p5WVc4YVNDTXBGbURlOGhjWEFmU1M2Ti1uUFQ0RGRFSTVxMFFRMFFmSEdQZDk4bGFFNXdwZWZ3VjlDaGVHQmNQeW1MYQ?oc=5",
+      "published": "Wed, 02 Dec 2026 07:43:40 GMT",
+      "source": "Google News 日本経済",
+      "score": 14,
+      "category": "為替・金利"
+    },
+    {
+      "title": "日経平均前引け 反落 352円安の6万1257円 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OcV9oZkw3bzU5c01HWWl6NXdnNC1vMGM3SUxtSHBoMWtrLTBoNG56eXNZb0loYmJoS2pDLURMNElCMV8yZVNpbW9NV2hxZXF4TUhEU042ZGU4dlY3SUdDT1VkbGVBOEF4ZG1OWA?oc=5",
+      "published": "Fri, 04 Dec 2026 02:40:03 GMT",
+      "source": "Google News 日本経済",
+      "score": 14,
+      "category": "為替・金利"
+    },
+    {
+      "title": "エヌビディア フアンCEO 中国へう回輸出 可能性認める【解説】",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86031",
+      "published": "Fri, 04 Dec 2026 14:35:53 +0900",
+      "source": "NHK 経済",
+      "score": 11,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "【きょうのおはBiz 12月4日(金)】“約4か月ぶり円安” 背景は",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86074",
+      "published": "Fri, 04 Dec 2026 15:32:52 +0900",
       "source": "NHK 経済",
       "score": 10,
       "category": "為替・金利"
     },
     {
-      "title": "【きょうのおはBiz 12月3日(木)】原油等調達多角化法 成立",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85433",
-      "published": "Thu, 03 Dec 2026 17:02:21 +0900",
-      "source": "NHK 経済",
-      "score": 8,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "ガソリン価格への補助 きょうから段階的に縮小 12月中に5円分",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85335",
-      "published": "Thu, 03 Dec 2026 18:34:28 +0900",
-      "source": "NHK 経済",
-      "score": 8,
-      "category": "物価・家計"
-    },
-    {
-      "title": "自民税制調査会 東京と地方の税収格差是正 詰めの検討へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85311",
-      "published": "Wed, 02 Dec 2026 20:54:00 +0900",
+      "title": "自民税制調査会 EVの自動車重量税 道路負荷踏まえ税額検討急ぐ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86447",
+      "published": "Fri, 04 Dec 2026 18:34:54 +0900",
       "source": "NHK 経済",
       "score": 8,
       "category": "政策・財政"
     },
     {
-      "title": "【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85590",
-      "published": "Thu, 03 Dec 2026 18:57:00 +0900",
+      "title": "居住実態ないマンションに「空室税」 全国初の条例成立 神戸市",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86251",
+      "published": "Fri, 04 Dec 2026 15:43:23 +0900",
       "source": "NHK 経済",
-      "score": 6,
+      "score": 8,
+      "category": "政策・財政"
+    },
+    {
+      "title": "来年度予算編成の基本方針を閣議決定",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86062",
+      "published": "Fri, 04 Dec 2026 13:16:19 +0900",
+      "source": "NHK 経済",
+      "score": 8,
+      "category": "政策・財政"
+    },
+    {
+      "title": "日本経済新聞が漏洩通知の遅れに回答 AIに会員の判断を任せた企業は本人への連絡が最後になる（尾藤克之） - エキスパート - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWlORklmNFBaS2tOOW5fQXZiQTJNcGV4OFNnNUx0S3FMNEhkeEcyYlIxOVFmVjdEd2s0aDNmSi1YVHJyWDZMS19MUDVJUmc1ZHdWQlMyT09sZmxpVzlMY1lWZFhZdEVpcGZ0eU9OVU5qV2ZfVnFVQjh5TDdNYVJQRDFySHp5WWtQ?oc=5",
+      "published": "Thu, 03 Dec 2026 21:20:31 GMT",
+      "source": "Google News 日本経済",
+      "score": 8,
       "category": "企業・産業"
     },
     {
-      "title": "連合 春闘賃上げ方針決定に「賃上げ疲れ」企業も どう打開？",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85307",
-      "published": "Wed, 02 Dec 2026 22:01:51 +0900",
+      "title": "政府備蓄米10万トン追加買い戻し了承 100万トン再来年に回復へ",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86373",
+      "published": "Fri, 04 Dec 2026 18:23:27 +0900",
       "source": "NHK 経済",
-      "score": 6,
+      "score": 7,
+      "category": "政策・財政"
+    },
+    {
+      "title": "クールジャパン機構 政府も廃止に向けて対応 赤澤経産相",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86184",
+      "published": "Fri, 04 Dec 2026 12:20:00 +0900",
+      "source": "NHK 経済",
+      "score": 7,
+      "category": "政策・財政"
+    },
+    {
+      "title": "政府備蓄米の保管期間5→3年、買い入れ数量も拡大 生産活動の支えに - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85UjJXa3Z0YTdkU3ZTUWllVlZPSThYWTkyQkZ2ODVWYThnS0xzUHVKY3BUQklLZDBqbDBmLVdJZ19SX1JabWVkTUdXY3hXQk54VGVPM1VjWmhSay1zZTM2QjFBanhBdzJKNjN1MA?oc=5",
+      "published": "Fri, 04 Dec 2026 06:05:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 5,
+      "category": "政策・財政"
+    },
+    {
+      "title": "ビットコイン15%急落、5万ドル割れ迫る AIの暗号解読リスク浮上 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZV2haMy0xcVJqMlZzNENncVhnTUdsbDdoS1hDME1PaE54WEZPanlRNTgyWHZNVFVwR2hqa1pVOElIR1VHZ2dhblFRby0taTdqSVdPcDZLZ3lpQlNuMkxlaElRNG44ejdhMVlNaw?oc=5",
+      "published": "Thu, 03 Dec 2026 21:10:22 GMT",
+      "source": "Google News 日本経済",
+      "score": 4,
       "category": "企業・産業"
     },
     {
-      "title": "外国人在留資格「高度専門職」見直し調整 年収基準引き上げ案",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85959",
-      "published": "Thu, 03 Dec 2026 20:29:00 +0900",
+      "title": "日本経済新聞ID漏洩の71件に訪問履歴 AIマーケティング基盤は会員が入力していない情報まで預かる - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmdSVWxkcmdYbkQyWHRFaVVQa3lSOVB5Y3ppN255ZzRFMW5OOFFFeVdtNWpuNW40X3VYRTNhX3ZXd2pJT1ZZU2xnZjJWSXhudFJIUkxJMDA2RWV2R0RGaXBPTFFRSGcyclZtLUFkYVB5M0FzazlpLW5oRVliS0M0dGdkSDRvSGFl?oc=5",
+      "published": "Mon, 30 Nov 2026 21:20:34 GMT",
+      "source": "Google News 日本経済",
+      "score": 4,
+      "category": "企業・産業"
+    },
+    {
+      "title": "ジャパネットHD、正社員15%賃上げ AIなど専門スキル手当 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZNHhaSGRwcnV0eWJ0dGticlRydlBQdHNEeUZoTm9LV2JoNkJFeDFMT3FQa3RmVFpHQzBBRDBkUzl0TGdfM1BoTzA3OGs2ZEp0NmtQdDJhYW9FNE0xNld0b3F5MGRKWDc0MFg1bQ?oc=5",
+      "published": "Thu, 03 Dec 2026 19:00:00 GMT",
+      "source": "Google News 日本経済",
+      "score": 4,
+      "category": "企業・産業"
+    },
+    {
+      "title": "キオクシア、最大2.2兆円の自社株買い 米国上場と株主還元の一石二鳥 - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvejMwdGJXMGU5MUJVUG5JYUZ3NjZKdDV5ZGIyM2xnSlByVVljT1VYZFVPZFRKUjlDdjVJLWN0dWlxN2lsZlkwdFo2M0E5RUNaTVVYMmpXVVNtU0o5TVRzejVQNHZ5YVYtRldyXw?oc=5",
+      "published": "Fri, 04 Dec 2026 09:29:07 GMT",
+      "source": "Google News 日本経済",
+      "score": 3,
+      "category": "経済ニュース"
+    },
+    {
+      "title": "京王電鉄 サイバー攻撃で営業利益見通しを20億円下方修正",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86551",
+      "published": "Fri, 04 Dec 2026 19:23:45 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "クールジャパン機構「期限待たず廃止すべき」有識者会議が結論",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85913",
-      "published": "Thu, 03 Dec 2026 20:24:53 +0900",
+      "title": "情報漏えいの楽天証券 セキュリティー対策が不十分",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86547",
+      "published": "Fri, 04 Dec 2026 19:16:37 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
     },
     {
-      "title": "ミズノ 顧客氏名など最大約5万5000件の個人情報漏えいの可能性",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85571",
-      "published": "Thu, 03 Dec 2026 16:03:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "ラピダス 量産計画見直し 超高性能品は再来年度以降で検討へ",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85689",
-      "published": "Thu, 03 Dec 2026 15:53:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "円相場 一時161円台 日米財務相会談に注目集まる",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85393",
-      "published": "Thu, 03 Dec 2026 05:23:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "片山財務相と米ベッセント財務長官 オンライン会談へ調整",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85370",
-      "published": "Thu, 03 Dec 2026 05:22:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "物流拠点でのトラック積み込み 人型ロボット活用の実証実験",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85367",
-      "published": "Thu, 03 Dec 2026 00:26:00 +0900",
-      "source": "NHK 経済",
-      "score": 2,
-      "category": "経済ニュース"
-    },
-    {
-      "title": "テレ東 外部サービス 不正アクセスで最大62万件余漏えい可能性",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261202de85339",
-      "published": "Wed, 02 Dec 2026 23:15:00 +0900",
+      "title": "円相場 日米の財務相会談あるも円買いの材料にならず",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86518",
+      "published": "Fri, 04 Dec 2026 18:56:07 +0900",
       "source": "NHK 経済",
       "score": 2,
       "category": "経済ニュース"
@@ -124,28 +164,28 @@
   ],
   "top_articles": [
     {
-      "title": "株価 値上がり AI・半導体銘柄に買い注文",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85535",
-      "published": "Thu, 03 Dec 2026 12:05:00 +0900",
+      "title": "日経平均終値1665円安、6万円割れ 「オープンAI苦戦」で半導体売り - 日本経済新聞",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXMGRNQ1ExSFhYenNsc2ttXzlDWFl4cTFLRk03SFVmSGl2NVNMaUZ6V0lkTGxmOHNYZ3l1QUM3REw5SnZMUnM0di1DUlVKUlRjNHdReTdWVm9HeWFRS1BPSkVlVHFrSDlhNzBlbw?oc=5",
+      "published": "Fri, 04 Dec 2026 02:55:47 GMT",
+      "source": "Google News 日本経済",
+      "score": 23,
+      "category": "為替・金利"
+    },
+    {
+      "title": "株価 6万円割れ AI・半導体関連銘柄を中心に売り注文",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86181",
+      "published": "Fri, 04 Dec 2026 16:03:16 +0900",
       "source": "NHK 経済",
       "score": 16,
       "category": "企業・産業"
     },
     {
-      "title": "片山財務相がベッセント長官と会談 為替など高い警戒感で一致",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85995",
-      "published": "Fri, 04 Dec 2026 04:04:00 +0900",
-      "source": "NHK 経済",
-      "score": 10,
+      "title": "日経平均5日続伸、一時1400円高も失速 「投資の神様」バフェット氏死去 - 日経CNBC online",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TYVhMcDUxS3p5WVc4YVNDTXBGbURlOGhjWEFmU1M2Ti1uUFQ0RGRFSTVxMFFRMFFmSEdQZDk4bGFFNXdwZWZ3VjlDaGVHQmNQeW1MYQ?oc=5",
+      "published": "Wed, 02 Dec 2026 07:43:40 GMT",
+      "source": "Google News 日本経済",
+      "score": 14,
       "category": "為替・金利"
-    },
-    {
-      "title": "【きょうのおはBiz 12月3日(木)】原油等調達多角化法 成立",
-      "link": "https://news.web.nhk/newsweb/na/nd-20261203de85433",
-      "published": "Thu, 03 Dec 2026 17:02:21 +0900",
-      "source": "NHK 経済",
-      "score": 8,
-      "category": "経済ニュース"
     }
   ]
 }
